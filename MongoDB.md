@@ -24,4 +24,5 @@ la estructura de un documento se puede cambiar añadiendo campos nuevos o elimin
 ### Referencias Bibliográficas:
 
 https://www.purestorage.com/es/knowledge/what-is-mongodb.html
+
 https://www.mongodb.com/es/company/what-is-mongodb
