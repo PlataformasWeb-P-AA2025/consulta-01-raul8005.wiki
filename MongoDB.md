@@ -1,7 +1,7 @@
 # MONGODB
 
 ***
-![MongoDB](https://seeklogo.com/vector-logo/501224/mongodb)
+![](https://www.logo.wine/logo/MongoDB)
 
 ## ¿Que es MongoDB?
 
