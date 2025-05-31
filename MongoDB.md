@@ -1,5 +1,6 @@
 # MONGODB
 
+***
 
 ## ¿Que es MongoDB?
 
@@ -15,3 +16,11 @@ la estructura de un documento se puede cambiar añadiendo campos nuevos o elimin
 **Flexibilidad:** Como los datos se almacenan en documentos flexibles similares a JSON, el esquema de la base de datos no tiene que estar predefinido y los esquemas se pueden modificar dinámicamente sin causar tiempo de inactividad.
 
 **Fragmentación:** Ofrece escalabilidad horizontal a través de un proceso llamado fragmentación. La fragmentación divide los datos de un gran conjunto de datos y los distribuye entre varios servidores.
+
+
+
+
+### Referencias Bibliográficas:
+
+https://www.purestorage.com/es/knowledge/what-is-mongodb.html
+https://www.mongodb.com/es/company/what-is-mongodb
