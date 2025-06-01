@@ -1,5 +1,3 @@
-# Proceso de instalar MongoDB
-
 ## Instalar MongoDB
 
 Recurrimos a la documentación oficial de MongoDB, para acceder correctamente a los archivos correctos, en este caso para instalar en Ubuntu, visitando en el sitio oficial: 
