@@ -1,7 +1,6 @@
 ## ¿Que es MongoDB?
 ![MongoDB](https://imgs.search.brave.com/Ji6uZkDjFQje7Xej7qxYo44QKhuo7j-xeDpk36f5I4Y/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9hc3Nl/dHMuc3RpY2twbmcu/Y29tL2ltYWdlcy81/ODQ4MTAyMWNlZjEw/MTRjMGI1ZTQ5NGIu/cG5n)
 
-
 MongoDB es una base de datos NoSQL de código abierto. Como base de datos no relacional, puede procesar datos estructurados, semiestructurados y no estructurados. Utiliza un modelo de datos no relacional orientado a documentos y un lenguaje de consulta no estructurado. MongoDB es una base de datos de documentos que ofrece una gran escalabilidad y flexibilidad, y un modelo de consultas e indexación avanzado.
 
 ## Cómo funciona MongoDB
