@@ -62,3 +62,15 @@ Abre MongoDB Compass, la aplicación gráfica oficial para conectarse, visualiza
 
 `mongodb-compass`
 
+## MongoDB debería funcionar de las siguientes maneras
+
+**En la terminal (con mongosh)**
+
+![Mongosh](https://github.com/user-attachments/assets/8723a057-3f2f-43e0-a9dc-3eadbd7993e4)
+
+
+**En la interfaz gráfica (con mongodb-compass)**
+
+
+![MongoDB-Compass](https://github.com/user-attachments/assets/9f0a8c50-f191-428d-8ca7-9b103825d747)
+
