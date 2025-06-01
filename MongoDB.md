@@ -1,7 +1,3 @@
-# MONGODB
-
-***
-![](https://www.logo.wine/logo/MongoDB)
 ## ¿Que es MongoDB?
 
 MongoDB es una base de datos NoSQL de código abierto. Como base de datos no relacional, puede procesar datos estructurados, semiestructurados y no estructurados. Utiliza un modelo de datos no relacional orientado a documentos y un lenguaje de consulta no estructurado. MongoDB es una base de datos de documentos que ofrece una gran escalabilidad y flexibilidad, y un modelo de consultas e indexación avanzado.
