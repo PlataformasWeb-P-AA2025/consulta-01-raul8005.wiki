@@ -1,1 +1,1 @@
-Welcome to the consulta-01-raul8005 wiki!
+Esta wiki tiene como objetivo investigar y documentar la instalación de la base de datos MongoDB en el sistema operativo Ubuntu (distribución Linux).
