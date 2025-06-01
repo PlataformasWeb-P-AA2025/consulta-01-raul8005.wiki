@@ -4,4 +4,4 @@ Esta wiki tiene como objetivo investigar y documentar la instalación de la base
 
 **Nombre:** Raul Ignacio medina Castillo
 
-**Paralelo: **"B"
+**Paralelo:** "B"
