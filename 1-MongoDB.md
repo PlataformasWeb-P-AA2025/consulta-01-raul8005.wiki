@@ -19,6 +19,8 @@ la estructura de un documento se puede cambiar añadiendo campos nuevos o elimin
 
 ### Referencias Bibliográficas:
 
-https://www.purestorage.com/es/knowledge/what-is-mongodb.html
+Pure Storage. (s.f.). ¿Qué es MongoDB? Pure Storage. https://www.purestorage.com/es/knowledge/what-is-mongodb.html
 
-https://www.mongodb.com/es/company/what-is-mongodb
+MongoDB, Inc. (s.f.). ¿Qué es MongoDB? https://www.mongodb.com/es/company/what-is-mongodb
+
+
